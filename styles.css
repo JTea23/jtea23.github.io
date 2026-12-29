@@ -1,0 +1,286 @@
+/* ==============================
+   General page styling
+   ============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #171717;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+
+/* ==============================
+   Navigation bar
+   ============================== */
+
+.navbar {
+    background-color: #36563f;
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    position: relative;
+    z-index: 2;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+    background-color: #52765b;
+}
+
+.nav-link.active {
+    background-color: #75987b;
+}
+
+
+/* ==============================
+   Home page layout
+   ============================== */
+
+.home-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 65px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    position: relative;
+    z-index: 1;
+}
+
+
+/* ==============================
+   Profile picture placeholder
+   ============================== */
+
+.profile-photo-placeholder {
+    width: 160px;
+    height: 175px;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.placeholder-head {
+    width: 70px;
+    height: 74px;
+    border: 2px solid #222222;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 45px;
+}
+
+.placeholder-body {
+    width: 135px;
+    height: 55px;
+    border: 2px solid #222222;
+    border-bottom: none;
+    border-radius: 35px 35px 0 0;
+    position: absolute;
+    bottom: 0;
+    left: 12px;
+}
+
+
+/* ==============================
+   Introduction
+   ============================== */
+
+.introduction {
+    flex: 1;
+    text-align: center;
+    max-width: 650px;
+}
+
+.greeting {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.introduction h1 {
+    font-size: clamp(42px, 7vw, 68px);
+    font-weight: 400;
+    font-style: italic;
+    white-space: nowrap;
+}
+
+.name-divider {
+    width: 100%;
+    height: 2px;
+    background-color: #52765b;
+    margin: 15px 0 30px;
+}
+
+.bio {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   Jasmine botanical background
+   ============================== */
+
+.botanical-background {
+    position: fixed;
+    top: 90px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 90px);
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.botanical {
+    position: absolute;
+    width: 280px;
+    height: auto;
+    opacity: 0.30;
+}
+
+.botanical-top-left {
+    top: 0;
+    left: -90px;
+    transform: rotate(-15deg);
+}
+
+.botanical-top-right {
+    top: 10px;
+    right: -120px;
+    transform: rotate(110deg);
+}
+
+.botanical-bottom-left {
+    bottom: -130px;
+    left: -100px;
+    transform: rotate(45deg);
+}
+
+.botanical-bottom-right {
+    bottom: -100px;
+    right: -100px;
+    transform: rotate(190deg);
+}
+
+
+/* ==============================
+   Other pages
+   ============================== */
+
+.page-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 65px 40px;
+    position: relative;
+    z-index: 1;
+}
+
+.page-content h1 {
+    font-size: 42px;
+    font-weight: 400;
+}
+
+
+/* ==============================
+   Responsive design
+   ============================== */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 15px;
+        min-height: 75px;
+    }
+
+    .nav-links {
+        gap: 5px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .nav-link {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .home-content {
+        flex-direction: column;
+        padding: 60px 20px;
+        gap: 30px;
+    }
+
+    .introduction h1 {
+        font-size: clamp(36px, 9vw, 52px);
+        white-space: normal;
+    }
+
+    .greeting {
+        font-size: 28px;
+    }
+
+    .name-divider {
+        margin: 15px 0 20px;
+    }
+
+    .bio {
+        font-size: 17px;
+    }
+
+    .botanical {
+        position: absolute;
+        width: 240px;
+        height: auto;
+        opacity: 0.35;
+    }
+
+    .botanical-top-left {
+        top: 0;
+        left: -75px;
+        transform: rotate(-15deg);
+    }
+
+    .botanical-top-right {
+        top: 15px;
+        right: -85px;
+        transform: rotate(110deg);
+    }
+
+    .botanical-bottom-left {
+        bottom: -100px;
+        left: -85px;
+        transform: rotate(45deg);
+    }
+
+    .botanical-bottom-right {
+        bottom: -90px;
+        right: -85px;
+        transform: rotate(190deg);
+    }
+
+}

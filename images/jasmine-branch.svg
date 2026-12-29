@@ -1,0 +1,129 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 400 320"
+     fill="none">
+
+  <!-- Fine branching stems -->
+  <g stroke="#687047" stroke-width="1.5"
+     stroke-linecap="round">
+
+    <path d="M25 290 Q100 220 170 160 Q250 90 370 25"/>
+    <path d="M170 160 Q135 100 95 45"/>
+    <path d="M230 110 Q270 140 325 155"/>
+    <path d="M105 225 Q65 190 30 180"/>
+    <path d="M285 75 Q300 45 305 15"/>
+
+  </g>
+
+  <!-- Leaves: irregular, narrow, slightly curled -->
+
+  <g stroke="#777C4D" stroke-width="0.8">
+
+    <path d="M95 45 Q65 5 50 25 Q58 55 95 45Z"
+          fill="#858957"/>
+    <path d="M95 45 Q70 35 55 27"
+          fill="none"/>
+
+    <path d="M120 95 Q85 55 75 70 Q80 105 120 95Z"
+          fill="#697342"/>
+
+    <path d="M170 160 Q145 105 155 78 Q181 110 170 160Z"
+          fill="#858957"/>
+
+    <path d="M195 140 Q165 95 185 80 Q210 105 195 140Z"
+          fill="#697440"/>
+
+    <path d="M230 110 Q225 65 250 52 Q265 88 230 110Z"
+          fill="#8B905B"/>
+
+    <path d="M250 100 Q275 60 295 70 Q280 100 250 100Z"
+          fill="#737A46"/>
+
+    <path d="M270 130 Q300 95 320 115 Q300 140 270 130Z"
+          fill="#858B54"/>
+
+    <path d="M325 155 Q355 115 375 130 Q360 155 325 155Z"
+          fill="#737A46"/>
+
+    <path d="M305 15 Q290 -5 280 10 Q285 35 305 15Z"
+          fill="#777D49"/>
+
+    <path d="M105 225 Q65 190 48 205 Q65 230 105 225Z"
+          fill="#8B905A"/>
+
+    <path d="M75 245 Q40 215 30 230 Q45 255 75 245Z"
+          fill="#687342"/>
+
+    <path d="M145 185 Q115 145 100 160 Q110 190 145 185Z"
+          fill="#7C824E"/>
+
+  </g>
+
+  <!-- Fine leaf veins -->
+  <g stroke="#B1AD7A" stroke-width="0.8"
+     opacity="0.8">
+
+    <path d="M95 45 L55 27"/>
+    <path d="M120 95 L80 73"/>
+    <path d="M170 160 L158 85"/>
+    <path d="M195 140 L187 87"/>
+    <path d="M230 110 L250 55"/>
+    <path d="M250 100 L290 73"/>
+    <path d="M270 130 L315 117"/>
+    <path d="M325 155 L370 132"/>
+    <path d="M105 225 L50 207"/>
+    <path d="M75 245 L32 232"/>
+    <path d="M145 185 L104 162"/>
+
+  </g>
+
+  <!-- Jasmine flowers -->
+  <g stroke="#D8D6C6" stroke-width="0.8">
+
+    <!-- Flower 1 -->
+    <g transform="translate(145 120) rotate(-15)">
+
+      <ellipse cy="-13" rx="9" ry="16"
+               fill="#FAF9F0"/>
+      <ellipse cx="12" cy="-4" rx="9" ry="16"
+               transform="rotate(72 12 -4)"
+               fill="#F5F3E9"/>
+      <ellipse cx="8" cy="11" rx="9" ry="16"
+               transform="rotate(144 8 11)"
+               fill="#FAF9F0"/>
+      <ellipse cx="-8" cy="11" rx="9" ry="16"
+               transform="rotate(-144 -8 11)"
+               fill="#F4F2E6"/>
+      <ellipse cx="-12" cy="-4" rx="9" ry="16"
+               transform="rotate(-72 -12 -4)"
+               fill="#FAF9F0"/>
+
+      <circle r="3" fill="#D9C991" stroke="none"/>
+
+    </g>
+
+    <!-- Flower 2 -->
+    <g transform="translate(315 155) scale(.7) rotate(20)">
+
+      <ellipse cy="-13" rx="9" ry="16"
+               fill="#FAF9F0"/>
+      <ellipse cx="12" cy="-4" rx="9" ry="16"
+               transform="rotate(72 12 -4)"
+               fill="#F5F3E9"/>
+      <ellipse cx="8" cy="11" rx="9" ry="16"
+               transform="rotate(144 8 11)"
+               fill="#FAF9F0"/>
+      <ellipse cx="-8" cy="11" rx="9" ry="16"
+               transform="rotate(-144 -8 11)"
+               fill="#F4F2E6"/>
+      <ellipse cx="-12" cy="-4" rx="9" ry="16"
+               transform="rotate(-72 -12 -4)"
+               fill="#FAF9F0"/>
+
+      <circle r="3" fill="#D9C991" stroke="none"/>
+
+    </g>
+
+  </g>
+
+</svg>
